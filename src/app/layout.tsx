@@ -18,7 +18,7 @@ const ibmPlexSans = IBM_Plex_Sans({
 
 /* ─── GLOBAL METADATA ─── */
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com"),
+  metadataBase: new URL((process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com").replace(/\/$/,+"")),
   title: {
     default: "Jean-Marc Kouassi — Audit Financier, Expertise Comptable & Business Development",
     template: "%s | Jean-Marc Kouassi",

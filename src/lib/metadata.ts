@@ -1,7 +1,7 @@
 /* ─── Constructeur de métadonnées SEO par page ─── */
 import type { Metadata } from "next";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com";
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com").replace(/\/$/, "");
 const SITE_NAME = "Jean-Marc Kouassi Consulting";
 const DEFAULT_DESCRIPTION =
   "Consultant indépendant spécialisé en audit financier, expertise comptable et développement commercial en Afrique de l'Ouest.";
